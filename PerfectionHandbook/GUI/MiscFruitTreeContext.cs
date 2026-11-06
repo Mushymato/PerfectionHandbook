@@ -93,9 +93,12 @@ public sealed partial record FruitTreeDisplay(
                 if (fruitDisplays.Count >= MAX_COUNT)
                     break;
             }
-            while (fruitDisplays.Count < MAX_COUNT)
+            if (fruitDisplays.Count > 0)
             {
-                fruitDisplays.Add(new(fruitDisplays[^1].Info, GetFruitOffset(fruitDisplays)));
+                while (fruitDisplays.Count < MAX_COUNT)
+                {
+                    fruitDisplays.Add(new(fruitDisplays[^1].Info, GetFruitOffset(fruitDisplays)));
+                }
             }
         }
         return new(treeId, saplingInfo, fruitTreeData, plantedCount, displayText, sprite, fruitDisplays);
