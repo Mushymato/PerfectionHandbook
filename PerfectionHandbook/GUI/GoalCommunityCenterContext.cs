@@ -28,6 +28,7 @@ public sealed record CommunityCenterBundleDisplay(
     SDUISprite BundleIcon,
     IReadOnlyList<CommunityCenterBundleIngredient> BundleIngredients,
     string RoomName,
+    int RoomOrder,
     Item? Reward
 ) : IPageDisplayEntry
 {
@@ -87,6 +88,16 @@ public sealed class GoalCommunityCenterContext(IGoalContext goalCtx)
                 ),
                 _ => "???",
             };
+            int roomOrder = bundleKeyParts[0] switch
+            {
+                "Pantry" => 0,
+                "Crafts Room" => 1,
+                "Fish Tank" => 2,
+                "Boiler Room" => 3,
+                "Bulletin Board" => 4,
+                "Abandoned Joja Mart" => 5,
+                _ => 99,
+            };
             CommunityCenterBundleDisplay display = new(
                 bundleKey,
                 !bundle.complete,
@@ -98,11 +109,12 @@ public sealed class GoalCommunityCenterContext(IGoalContext goalCtx)
                 bundleTx,
                 bundleIngredients,
                 roomDisplayName,
+                roomOrder,
                 bundle.rewardDescription.Split(' ').Length < 3 ? null : bundle.getReward()
             );
             bundleDisplay.Add(display);
         }
-        return bundleDisplay;
+        return bundleDisplay.OrderBy(bundle => bundle.RoomOrder).ToList();
     }
 
     public static IReadOnlyList<CommunityCenterBundleIngredient> GetBundleIngredients(Bundle bundle)

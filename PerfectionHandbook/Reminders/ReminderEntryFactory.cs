@@ -396,6 +396,9 @@ public static class ReminderEntryFactory
             }
         }
 
+        if (!subReminders.Any())
+            return false;
+
         SDUISprite sprite = GoalCommunityCenterContext.GetBundleTexture(bundle);
         entryDisplay = new ReminderEntryDisplay(
             I18n.Reminder_Verb_Bundle(bundle.label),

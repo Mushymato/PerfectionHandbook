@@ -80,6 +80,7 @@ public sealed partial class RemindersContext()
 
     internal void ReplaceAllBundleEntries()
     {
+        List<ReminderEntry> toRemove = [];
         for (int i = 0; i < ReminderEntries.Count; ++i)
         {
             ReminderEntry entry = ReminderEntries[i];
@@ -87,8 +88,15 @@ public sealed partial class RemindersContext()
             {
                 entry = new(entry.Kind, entry.EntryId, entry.FromMod);
                 ReminderEntries[i] = entry;
-                entry.Active = true;
+                if (entry.Display is null)
+                    toRemove.Add(entry);
+                else
+                    entry.Active = true;
             }
+        }
+        foreach (ReminderEntry entry in toRemove)
+        {
+            RemoveEntry(entry);
         }
     }
 }
