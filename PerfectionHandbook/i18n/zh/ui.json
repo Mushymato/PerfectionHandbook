@@ -56,4 +56,5 @@
   "ui.event.count": "{{seen}}/{{count}}个事件，{{ready}}个可触发",
   "ui.prev-page": "上一页",
   "ui.next-page": "下一页",
+  "ui.immersive-mode": "使用它的时机尚未到来。"
 }

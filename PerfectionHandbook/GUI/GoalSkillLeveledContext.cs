@@ -3,6 +3,7 @@ using PerfectionHandbook.GUI.Shared;
 using PerfectionHandbook.Integration;
 using PerfectionHandbook.Reminders;
 using PropertyChanged.SourceGenerator;
+using StardewModdingAPI;
 using StardewValley;
 using StardewValley.Extensions;
 
@@ -164,7 +165,13 @@ public sealed class GoalSkillLeveledContext(IGoalContext goalCtx)
         {
             foreach (string scSkill in SpacecoreSkillDisplay.spaceCoreApi.GetCustomSkills())
             {
-                skillDisplays.Add(new SpacecoreSkillDisplay(scSkill));
+                SpacecoreSkillDisplay scSkillDispl = new(scSkill);
+                if (scSkillDispl.SkillIcon?.Texture == null)
+                {
+                    ModEntry.Log($"Spacecore skill '{scSkill}' has invalid skill icon", LogLevel.Warn);
+                    continue;
+                }
+                skillDisplays.Add(scSkillDispl);
             }
         }
 

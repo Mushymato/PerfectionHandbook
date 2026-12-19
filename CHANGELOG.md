@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.4](https://github.com/Mushymato/PerfectionHandbook/tree/1.0.5) - 2026-12-18
+
+### Added
+- Immersive Mode: no book until Qi's Walnut Room event is seen.
+
+### Changed
+- Perfection Handbook price is now 10 stone.
+
+### Fixed
+- NRE for missing spacecore skill icon
+
 ## [1.0.4](https://github.com/Mushymato/PerfectionHandbook/tree/1.0.4) - 2026-11-29
 
 ### Fixed

@@ -83,7 +83,27 @@ public static class AssetManager
         IDictionary<string, ShopData> data = assets.AsDictionary<string, ShopData>().Data;
         if (data.TryGetValue("Bookseller", out ShopData? booksellers))
         {
-            booksellers.Items.Add(new ShopItemData() { Id = ObjectQId_Book, ItemId = ObjectId_Book });
+            booksellers.Items.Add(
+                new ShopItemData()
+                {
+                    Id = ObjectQId_Book,
+                    ItemId = ObjectId_Book,
+                    TradeItemId = "(O)390",
+                    TradeItemAmount = 10,
+                }
+            );
+        }
+        if (data.TryGetValue("QiGemShop", out ShopData? qiGemShop))
+        {
+            qiGemShop.Items.Add(
+                new ShopItemData()
+                {
+                    Id = ObjectQId_Book,
+                    ItemId = ObjectId_Book,
+                    TradeItemId = "(O)390",
+                    TradeItemAmount = 10,
+                }
+            );
         }
     }
 

@@ -20,6 +20,7 @@ public sealed class ModConfig
     public KeybindList RemindersEditModifierKey { get; set; } = new KeybindList();
     public int RemindersMaxCount { get; set; } = 12;
     public bool RemindersDefaultExpanded { get; set; } = true;
+    public bool ImmersiveMode { get; set; } = false;
     public SDUINineGridPlacement RemindersHUDPosition
     {
         get => field;
@@ -55,6 +56,13 @@ public sealed class ModConfig
             {
                 ModEntry.help.WriteConfig(this);
             }
+        );
+        gmcm.AddBoolOption(
+            mod,
+            () => ImmersiveMode,
+            (value) => ImmersiveMode = value,
+            I18n.Config_Name_ImmersiveMode,
+            I18n.Config_Desc_ImmersiveMode
         );
         gmcm.AddKeybindList(
             mod,

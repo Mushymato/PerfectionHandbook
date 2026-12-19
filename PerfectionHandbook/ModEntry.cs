@@ -207,7 +207,11 @@ public sealed class ModEntry : Mod
     private void OnDayStarted(object? sender, DayStartedEventArgs e)
     {
         NPCInfoCache.RecheckNPCInstances();
-        if (config.AutoExportCardPeriod > 0 && (Game1.Date.TotalDays + 1) % config.AutoExportCardPeriod == 0)
+        if (
+            config.AutoExportCardPeriod > 0
+            && (Game1.Date.TotalDays + 1) % config.AutoExportCardPeriod == 0
+            && MenuHandler.ImmersiveModeReady()
+        )
         {
             try
             {

@@ -26,5 +26,7 @@
   "config.desc.RemindersDefaultExpanded": "更改是否默认显示子提醒（例如制作配方材料）",
   "config.name.RemindersHUDPosition": "HUD 位置",
   "config.desc.RemindersHUDPosition": "更改提醒 HUD 在屏幕上的位置。",
+  "config.name.ImmersiveMode": "沉浸模式",
+  "config.desc.ImmersiveMode": "完美手册只有在解锁齐先生的核室后才可使用。",
   "config.gmcm.more-configs": "完美手册菜单中有更多配置选项。"
 }

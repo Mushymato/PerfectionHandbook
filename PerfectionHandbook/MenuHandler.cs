@@ -99,6 +99,11 @@ public static class MenuHandler
     {
         if (!Context.IsWorldReady)
             return;
+        if (!ImmersiveModeReady())
+        {
+            Game1.addHUDMessage(new HUDMessage(I18n.Ui_ImmersiveMode()) { noIcon = true });
+            return;
+        }
         HandbookContext context = new(Game1.player);
         IMenuController? menuCtrl = viewEngine.CreateMenuControllerFromAsset(VIEW_ASSET_HANDBOOK, context);
         menuCtrl.CloseAction = HandbookCloseAction;
@@ -107,6 +112,11 @@ public static class MenuHandler
         menuCtrl.CloseSound = string.Empty;
         Game1.activeClickableMenu = menuCtrl.Menu;
         handbook.Value.SetTarget(menuCtrl, context);
+    }
+
+    public static bool ImmersiveModeReady()
+    {
+        return !ModEntry.config.ImmersiveMode || Game1.player.eventsSeen.Contains("10040609");
     }
 
     private static void HandbookCloseAction()

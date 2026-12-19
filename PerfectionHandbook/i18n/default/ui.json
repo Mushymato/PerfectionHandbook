@@ -55,5 +55,6 @@
   "ui.friend.tooltip": "{{friend}} ({{friendship}})",
   "ui.event.count": "{{seen}}/{{count}} events, {{ready}} ready",
   "ui.prev-page": "Prev Page",
-  "ui.next-page": "Next Page"
+  "ui.next-page": "Next Page",
+  "ui.immersive-mode": "The time to use this has yet to arrive."
 }
