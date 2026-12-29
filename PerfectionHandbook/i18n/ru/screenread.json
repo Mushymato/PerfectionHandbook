@@ -1,0 +1,7 @@
+{
+  "screenread.cropday.growing": "День {{day}}, растёт",
+  "screenread.cropday.harvest": "День {{day}}, сбор урожая",
+  "screenread.fish.catch.yes": "Можно поймать сегодня:",
+  "screenread.fish.catch.no": "Нельзя поймать сегодня:",
+  "screenread.fish.catch": "{{catchable}} Локация: {{location}}, время: {{time}}, сезон: {{season}}, погода: {{weather}}"
+}
