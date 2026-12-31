@@ -93,6 +93,13 @@ public record SDUISprite(
 
     public SDUISprite(Texture2D Texture, Rectangle SourceRect)
         : this(Texture, SourceRect, SDUIEdges.NONE, new()) { }
+
+    public static SDUISprite? TryGet(Texture2D? texture)
+    {
+        if (texture == null)
+            return null;
+        return new SDUISprite(texture);
+    }
 };
 
 /// <summary>

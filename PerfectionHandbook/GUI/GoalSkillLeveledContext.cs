@@ -113,7 +113,7 @@ public sealed record VanillaSkillDisplay(int SkillIdx, int MaxLevel)
 public sealed record SpacecoreSkillDisplay(string SkillId)
     : AbstractSkillDisplay(
         spaceCoreApi!.GetDisplayNameOfCustomSkill(SkillId),
-        new(spaceCoreApi!.GetSkillIconForCustomSkill(SkillId)),
+        SDUISprite.TryGet(spaceCoreApi!.GetSkillIconForCustomSkill(SkillId))!,
         10
     )
 {

@@ -639,7 +639,10 @@ public static class ItemInfoCache
             string? qId = ItemRegistry.QualifyItemId(cropData.HarvestItemId);
             if (qId == null)
             {
-                ModEntry.LogOnce($"Failed to qualify HarvestItemId '{qId}' from crop '{seedId}'", LogLevel.Warn);
+                ModEntry.LogOnce(
+                    $"Failed to qualify HarvestItemId '{cropData.HarvestItemId}' from crop '{seedId}'",
+                    LogLevel.Warn
+                );
                 continue;
             }
             if (!cacheRet.TryGetValue(qId, out ItemInfo? itemInfo))
