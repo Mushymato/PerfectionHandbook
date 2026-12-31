@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [1.0.6](https://github.com/Mushymato/PerfectionHandbook/tree/1.0.6) - 2026-12-30
 
+### Added
+- Русский (by [ellatuk](https://github.com/ellatuk))
+
 ### Fixed
 - NRE for missing spacecore skill icon (case 2)
 

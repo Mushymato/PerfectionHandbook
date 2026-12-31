@@ -144,6 +144,7 @@ These configs are only available from Perfection Handbook's own config menu:
 
 * English
 * 简体中文
+* Русский (by [ellatuk](https://github.com/ellatuk))
 
 ## Special Thanks
 
