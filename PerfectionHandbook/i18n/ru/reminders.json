@@ -1,0 +1,13 @@
+{
+  "reminder.btn.tooltip": "Изменить напоминания",
+  "reminder.verb.ship": "Отгрузить: {{thing}}",
+  "reminder.verb.fish": "Поймать: {{thing}}",
+  "reminder.verb.cook": "Приготовить: {{thing}}",
+  "reminder.verb.craft": "Создать: {{thing}}",
+  "reminder.verb.donate": "Пожертвовать: {{thing}}",
+  "reminder.verb.prepare": "Подготовить: {{thing}}",
+  "reminder.verb.bundle": "В узелок: {{thing}}",
+  "reminder.verb.build": "Построить: {{thing}}",
+  "reminder.verb.slay": "Победить: {{thing}}",
+  "reminder.verb.friend": "Подружиться: {{thing}}"
+}

@@ -1,0 +1,57 @@
+{
+  // крабовые ловушки
+  "crabpot.ocean": "Солёная вода",
+  "crabpot.freshwater": "Пресная вода",
+  "crabpot.estidepools": "Приливные лужи Восточного обрыва",
+  // резервные названия для ванильных локаций
+  "location.Default": "По умолчанию",
+  "location.Temp": "Временная",
+  "location.pneuma163.WorldNavigator_OffLimits": "Привет, Кэм :)",
+  /*
+https: //codeberg.org/pneuma163/StardewValleyMods/src/branch/main/World%20Navigator/i18n/default.json
+
+MIT License
+
+Copyright (c) 2024-2025 pneuma163
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+  */
+  "location.FarmHouse": "Фермерский дом",
+  "location.Greenhouse": "Теплица",
+  "location.FarmCave": "Пещера на ферме",
+  "location.HarveyRoom": "Комната Харви",
+  "location.BeachNightMarket": "Пляж Пеликана (Ночной рынок)",
+  "location.SebastianRoom": "Комната Себастиана",
+  "location.BugLand": "Логово жуков-мутантов",
+  "location.SandyHouse": "Оазис",
+  "location.WitchSwamp": "Болото ведьмы",
+  "location.WitchHut": "Хижина ведьмы",
+  "location.WitchWarpCave": "Пещера телепорта ведьмы",
+  "location.SkullCave": "Пещера Черепа",
+  "location.MermaidHouse": "Лодка с русалкой",
+  "location.BoatTunnel": "Тоннель к лодке Вилли",
+  "location.IslandSouth": "Юг Имбирного острова",
+  "location.IslandSouthEast": "Юго-восток Имбирного острова",
+  "location.IslandSouthEastCave": "Пещера на юго-востоке Имбирного острова",
+  "location.IslandEast": "Восток Имбирного острова",
+  "location.IslandWest": "Запад Имбирного острова и ферма",
+  "location.IslandNorth": "Север Имбирного острова",
+  "location.IslandHut": "Хижина Лео на острове",
+  "location.IslandWestCave1": "Пещера с головоломкой на западе Имбирного острова",
+  "location.IslandNorthCave1": "Грибная пещера на севере Имбирного острова",
+  "location.IslandFieldOffice": "Полевой офис на Имбирном острове",
+  "location.IslandFarmHouse": "Фермерский дом на Имбирном острове",
+  "location.CaptainRoom": "Каюта капитана на Имбирном острове",
+  "location.IslandShrine": "Святилище на Имбирном острове",
+  "location.IslandFarmCave": "Пещера на ферме Имбирного острова",
+  "location.LeoTreeHouse": "Домик Лео на дереве",
+  "location.QiNutRoom": "Ореховая комната Мистера Ки",
+  "location.MasteryCave": "Пещера мастерства",
+  "location.DesertFestival": "Пустыня Калико (Фестиваль)",
+  "location.LewisBasement": "Подвал Льюиса",
+  "location.Sunroom": "Зимний сад Кэролайн"
+}
